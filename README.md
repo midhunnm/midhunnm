@@ -1,5 +1,3 @@
-## Hi there 👋
-
 # 💫 About Me:
 <br>I’m currently working on my Computer Science Engineering degree at Vidya Academy of Science and Technologies.<br>I’m looking to collaborate on coding projects, hackathons, and building out new software applications.<br>I’m looking for help with navigating the APJ KTU syllabus and finding the best resources for my core subjects.<br>I’m currently learning advanced programming concepts, data structures, and software development.<br>Ask me about life as a CS engineering student in Thrissur and the tech topics I'm most passionate about.<br>Fun fact: I am surviving the rigorous KTU engineering curriculum!<br><br>
 
@@ -22,8 +20,5 @@
 
 ### 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=midhunnm&limit=5&theme=dark&combine_all_yearly_contributions=true)
-
----
-[![](https://komarev.com/ghpvc/?username=midhunnm&icon=5&color=0)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
